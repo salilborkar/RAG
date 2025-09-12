@@ -1,2 +1,2 @@
 # RAG
-a retrieval augmentation system (RAG) based on my notes taken on product management, software engineering and system design
+a retrieval augmentated generation system (RAG) on the best city in the US - San Diego. History, music, places to go, sports etc. 
